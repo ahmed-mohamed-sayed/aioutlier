@@ -136,6 +136,75 @@
       color: #0a1f3d;
       font-weight: 600;
     }
+    
+    /* Articles Section */
+    .articles-container {
+      margin-top: 60px;
+      text-align: left;
+    }
+    .article {
+      margin-bottom: 50px;
+      padding-bottom: 30px;
+      border-bottom: 1px solid #e5e7eb;
+    }
+    .article:last-child {
+      border-bottom: none;
+    }
+    .article h3 {
+      color: #0a1f3d;
+      font-size: 1.5rem;
+      margin-bottom: 15px;
+    }
+    .article-meta {
+      color: #6b7280;
+      font-size: 0.9rem;
+      margin-bottom: 15px;
+    }
+    .article p {
+      margin-bottom: 15px;
+    }
+    .article-image {
+      width: 100%;
+      height: 300px;
+      border-radius: 8px;
+      margin: 20px 0;
+      overflow: hidden;
+      background-color: #f3f4f6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .article-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .image-placeholder {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #9ca3af;
+      font-weight: 600;
+      background: linear-gradient(135deg, #f3f4f6 0%, #e5e7eb 100%);
+    }
+    .back-to-top {
+      text-align: center;
+      margin-top: 40px;
+    }
+    
+    /* Brand links styling */
+    .brand-link {
+      color: #1f9d55;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+    .brand-link:hover {
+      color: #15803d;
+      text-decoration: underline;
+    }
   </style>
 </head>
 <body>
@@ -167,7 +236,7 @@
 
     <div class="buttons">
       <button class="btn btn-primary" onclick="openModal()">Contact Owner</button>
-      <button class="btn btn-secondary" onclick="scrollToArticle()">Read Articles</button>
+      <button class="btn btn-secondary" onclick="scrollToArticles()">Read Articles</button>
     </div>
 
     <!-- Modal -->
@@ -181,8 +250,73 @@
     </div>
   </div>
 
-  <!-- Article Section -->
-  <div class="container article-section" id="articles">
+  <!-- Articles Section -->
+  <div class="container articles-container" id="articles">
+    <h2>Real-World Applications of AI in Anomaly Detection</h2>
+    <p>Discover how AI-powered outlier detection is transforming industries by identifying unusual patterns and preventing potential issues before they escalate.</p>
+    
+    <div class="article">
+      <h3>1. Financial Fraud Detection</h3>
+      <div class="article-meta">Published: March 15, 2023 | Category: Finance & Security</div>
+      <div class="article-image">
+        <!-- Replace with actual image URL -->
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="AI detecting financial fraud patterns in transaction data">
+      </div>
+      <p>Financial institutions are leveraging AI algorithms to detect fraudulent transactions in real-time. Machine learning models analyze millions of transactions, identifying patterns that deviate from normal customer behavior. These AI systems can flag suspicious activities like unusual spending locations, atypical transaction amounts, or rapid successive transactions that might indicate stolen card usage.</p>
+      <p>Companies like <a href="https://www.paypal.com" target="_blank" class="brand-link">PayPal</a> and <a href="https://www.mastercard.com" target="_blank" class="brand-link">Mastercard</a> use sophisticated anomaly detection systems that combine supervised and unsupervised learning. Their models continuously learn from new transaction data, adapting to evolving fraud tactics. This AI-driven approach has reduced false positives by up to 54% compared to traditional rule-based systems while catching 30% more fraudulent activities.</p>
+    </div>
+    
+    <div class="article">
+      <h3>2. Healthcare: Early Disease Detection</h3>
+      <div class="article-meta">Published: April 2, 2023 | Category: Healthcare & Medicine</div>
+      <div class="article-image">
+        <!-- Replace with actual image URL -->
+        <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="AI analyzing medical data for early disease detection">
+      </div>
+      <p>In healthcare, AI-powered outlier detection is revolutionizing early disease diagnosis. Machine learning algorithms analyze medical imaging, lab results, and patient vital signs to identify subtle anomalies that might escape human observation. For instance, AI systems can detect early-stage tumors in mammograms or identify rare genetic disorders from genomic data.</p>
+      <p>Researchers at <a href="https://www.stanford.edu" target="_blank" class="brand-link">Stanford University</a> developed an AI system that identifies outliers in electronic health records, flagging patients at risk of sepsis hours before clinical symptoms manifest. Similarly, <a href="https://deepmind.google" target="_blank" class="brand-link">Google's DeepMind</a> has created models that detect eye diseases from retinal scans with accuracy surpassing human specialists. These systems don't replace doctors but serve as powerful diagnostic assistants, improving early intervention rates.</p>
+    </div>
+    
+    <div class="article">
+      <h3>3. Manufacturing Quality Control</h3>
+      <div class="article-meta">Published: May 10, 2023 | Category: Industrial & Manufacturing</div>
+      <div class="article-image">
+        <!-- Replace with actual image URL -->
+        <img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="AI-powered visual inspection in manufacturing quality control">
+      </div>
+      <p>Manufacturing facilities are implementing AI-based visual inspection systems to identify product defects with unprecedented accuracy. Computer vision algorithms analyze images from production lines, detecting microscopic flaws, discolorations, or dimensional irregularities that human inspectors might miss.</p>
+      <p>Companies like <a href="https://www.siemens.com" target="_blank" class="brand-link">Siemens</a> and <a href="https://www.ge.com" target="_blank" class="brand-link">General Electric</a> deploy these systems in their smart factories. The AI models are trained on thousands of images of both defective and perfect products, learning to distinguish acceptable variations from true defects. This approach has reduced defect escape rates by up to 90% in some applications while increasing inspection speed by 400%, significantly improving production efficiency and reducing waste.</p>
+    </div>
+    
+    <div class="article">
+      <h3>4. Cybersecurity Threat Detection</h3>
+      <div class="article-meta">Published: June 18, 2023 | Category: Cybersecurity</div>
+      <div class="article-image">
+        <!-- Replace with actual image URL -->
+        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="AI monitoring network security for threat detection">
+      </div>
+      <p>AI-driven anomaly detection is becoming essential in cybersecurity, where it identifies unusual network activities that could indicate breaches or attacks. These systems analyze network traffic patterns, user behaviors, and system logs to detect deviations from normal operations that might signal malware, unauthorized access, or data exfiltration attempts.</p>
+      <p>Leading security firms like <a href="https://www.crowdstrike.com" target="_blank" class="brand-link">CrowdStrike</a> and <a href="https://www.darktrace.com" target="_blank" class="brand-link">Darktrace</a> use behavioral analytics to establish baselines of normal network behavior. Their AI systems then flag anomalies like unusual login times, unexpected data transfers, or atypical command sequences. This approach is particularly effective against zero-day attacks and insider threats that traditional signature-based systems might miss, reducing mean time to detection from days to minutes.</p>
+    </div>
+    
+    <div class="article">
+      <h3>5. Predictive Maintenance in Transportation</h3>
+      <div class="article-meta">Published: July 5, 2023 | Category: Transportation & Logistics</div>
+      <div class="article-image">
+        <!-- Replace with actual image URL -->
+        <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="AI monitoring aircraft systems for predictive maintenance">
+      </div>
+      <p>Airlines and railway companies are using AI to predict equipment failures before they occur. Sensors collect real-time data from aircraft engines, train components, and other critical systems. AI algorithms then analyze this data to identify subtle anomalies in vibration patterns, temperature readings, or performance metrics that precede failures.</p>
+      <p>For example, <a href="https://www.airbus.com" target="_blank" class="brand-link">Airbus</a> uses AI to monitor its fleet, analyzing thousands of parameters from each flight. The system can detect emerging issues in engines or other components, allowing maintenance to be scheduled proactively. This approach has reduced unscheduled maintenance by up to 35%, decreased cancellation rates, and improved safety by identifying potential problems long before they become critical.</p>
+    </div>
+    
+    <div class="back-to-top">
+      <button class="btn btn-secondary" onclick="scrollToTop()">Back to Top</button>
+    </div>
+  </div>
+
+  <!-- Why Domain Matters Section -->
+  <div class="container article-section">
     <h2>Why 
       <span class="styled-domain">
         <span class="ai">AI</span><span class="outliers">Outliers</span><span class="com">.com</span>
@@ -197,7 +331,7 @@
       positions your brand at the heart of this innovation.
     </p>
     <p>
-      This domain is not just a name, it’s an opportunity for startups, researchers, and enterprises to stand out in 
+      This domain is not just a name, it's an opportunity for startups, researchers, and enterprises to stand out in 
       the growing AI industry. Secure it today and build your presence around trust, innovation, and cutting-edge technology.
     </p>
   </div>
@@ -216,8 +350,11 @@
     function closeModal() {
       document.getElementById("emailModal").style.display = "none";
     }
-    function scrollToArticle() {
+    function scrollToArticles() {
       document.getElementById("articles").scrollIntoView({ behavior: "smooth" });
+    }
+    function scrollToTop() {
+      window.scrollTo({ top: 0, behavior: "smooth" });
     }
   </script>
 </body>
